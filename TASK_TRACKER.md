@@ -12,9 +12,16 @@ Legend: [x] done, [ ] to do, [~] waiting for your approval
 - [x] Write the 5 project documents
 - [~] Approve decisions listed in PROJECT_STATE.md
 
+### Day 2 (2026-12-15)
+- [x] Add existing HUD unchanged as `frontend/index.html` (byte-identical copy of the file built earlier; assumed to be the intended one, not yet confirmed by you)
+- [x] Write `scripts/check_env.py` (standard library only)
+- [x] Test the script's logic against a fake local server (not your laptop)
+- [x] Write `docs/RUN_ENV_CHECK.md` (Windows instructions)
+- [ ] **You run `check_env.py` on your laptop and send the output** (not done, so the environment is NOT yet verified)
+- [~] Confirm the HUD file is the one you want (Day 1 decision 1)
+
 ### Next
-- [ ] Day 2: add frontend to repo, environment check script (no installs)
-- [ ] Day 3: create Python virtual environment, install FastAPI, serve the frontend
+- [ ] Day 3 (after your check_env output): create Python virtual environment, install FastAPI, serve the frontend
 - [ ] Day 4–7: skeleton backend, config files, project README
 - [ ] Day 8: benchmark model + speech-to-text + text-to-speech together
 - [ ] Day 9–10: review benchmark, lock Phase 2 plan
